@@ -1,9 +1,4 @@
 ---
-title: Stanford-Boehm_Pycno_v1_ddPCR_Protocol_BeBOP
-
----
-
----
 # MIOP terms
 
 methodology_category: Omics Analysis
@@ -103,7 +98,7 @@ sterilise_method: All work spaces cleaned with 10% bleach, 70% EtOH, RNase Away 
 
 ---
 
-# Stanford-Boehm_Pycno_v1_ddPCR_Protocol_BeBOP
+# Stanford Boehm ddPCR Protocol for P. helianthoides nad5 Assay
 
 
 
